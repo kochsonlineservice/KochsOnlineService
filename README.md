@@ -27,6 +27,20 @@ Eine responsive Bestell-App mit dynamischem Warenkorb.
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellap)
 
+### 📸 Fotogram
+
+Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
+
+**Technologien:** HTML, CSS, JavaScript
+
+| Desktop | Mobile |
+|:---:|:---:|
+| ![Fotogram Desktop](./fotogramm-desktop.png) | ![Fotogram Mobile](./fotogramm-mobile.png) |
+
+[🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/Fotogramm/index.html)
+
+[💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/Fotogram02)
+
 ## 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.

@@ -1,5 +1,5 @@
 
-
+![RK Web Design Banner](./rk-profile-banner.png.jpg)
 # 👋 Hallo, ich bin Ralph Koch
 
 ### 💻 Frontend Developer in Training

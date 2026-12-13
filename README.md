@@ -41,6 +41,21 @@ Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/Fotogram02)
 
+
+### 📋 JOIN – Task Management
+
+Eine webbasierte Projektmanagement-Anwendung mit Kanban-Board und Kontaktverwaltung. Aufgaben können erstellt, organisiert und Teammitgliedern zugewiesen werden.
+
+**Projektart:** Teamprojekt
+
+**Technologien:** HTML, CSS, JavaScript, Firebase
+
+**Mein Beitrag:**
+- Entwicklung der Login-Seite
+- Entwicklung der Signup-Seite
+- Gestaltung und Einbindung des JOIN-Logos
+
+[💻 Zum GitHub-Teamprojekt](https://github.com/ITKadirKahraman/join)
 ## 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.

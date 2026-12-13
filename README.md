@@ -15,21 +15,27 @@ Mein Schwerpunkt liegt auf:
 - Responsive Webdesign
 - WordPress
 
+---
+
 ## 🚀 Meine Projekte
 
-### 🍔 Bestell App – Burger House
+![Bestell App – Burger House](./assets/profile/projekt-balken-bestellapp.png)
 
 Eine responsive Bestell-App mit dynamischem Warenkorb.
 
+**Technologien:** HTML, CSS, JavaScript
+
 | Desktop | Mobile |
 |:---:|:---:|
-| ![Desktop](./assets/bestellapp/desktop.webp) | ![Mobile](./assets/bestellapp/mobile.webp) |
+| ![Bestell App Desktop](./assets/bestellapp/desktop.webp) | ![Bestell App Mobile](./assets/bestellapp/mobile.webp) |
 
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/bestellap/)
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellap)
 
-### 📸 Fotogram
+---
+
+![Fotogram – Foto Galerie](./assets/profile/projekt-balken-fotogram.png)
 
 Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
@@ -43,8 +49,9 @@ Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/Fotogram02)
 
+---
 
-### 📋 JOIN – Task Management
+![JOIN – Teamprojekt](./assets/profile/projekt-balken-join.png)
 
 Eine webbasierte Aufgabenverwaltung mit Kanban-Board und Kontaktverwaltung.
 
@@ -66,11 +73,9 @@ Eine webbasierte Aufgabenverwaltung mit Kanban-Board und Kontaktverwaltung.
 [🚀 Live-Demo öffnen](https://join-3308.developerakademie.net/join/html/login.html)
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/Join)
+
+---
+
 ## 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.
-
-
-
-
-

@@ -35,7 +35,7 @@ Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
 | Desktop | Mobile |
 |:---:|:---:|
-| ![Fotogram Desktop](./fotogramm-desktop.png) | ![Fotogram Mobile](./fotogramm-mobile.png) |
+| ![Fotogram Desktop](./assets/fotogram/desktop.png) | ![Fotogram Mobile](./assets/fotogram/mobile.png) |
 
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/Fotogramm/index.html)
 

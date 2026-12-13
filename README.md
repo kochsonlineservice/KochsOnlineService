@@ -44,18 +44,26 @@ Eine interaktive Fotogalerie mit Bilderansicht und Navigation durch die Fotos.
 
 ### 📋 JOIN – Task Management
 
-Eine webbasierte Projektmanagement-Anwendung mit Kanban-Board und Kontaktverwaltung. Aufgaben können erstellt, organisiert und Teammitgliedern zugewiesen werden.
+Eine webbasierte Aufgabenverwaltung mit Kanban-Board und Kontaktverwaltung.
 
 **Projektart:** Teamprojekt
 
 **Technologien:** HTML, CSS, JavaScript, Firebase
 
 **Mein Beitrag:**
-- Entwicklung der Login-Seite
-- Entwicklung der Signup-Seite
+- Gestaltung und Entwicklung der Login-Seite
+- Gestaltung und Entwicklung der Signup-Seite
 - Gestaltung und Einbindung des JOIN-Logos
 
-[💻 Zum GitHub-Teamprojekt](https://github.com/ITKadirKahraman/join)
+**Meine gestalteten Seiten:**
+
+![JOIN Login](./assets/join/login.png)
+
+![JOIN Signup](./assets/join/signup.png)
+
+[🚀 Live-Demo öffnen](https://join-3308.developerakademie.net/join/html/login.html)
+
+[💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/Join)
 ## 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.

@@ -16,8 +16,15 @@ Mein Schwerpunkt liegt auf:
 - WordPress
 
 ### 🚀 Meine Projekte
+### 🍔 Bestell App
 
-Hier findest du eine Auswahl meiner bisherigen Projekte.
+Eine responsive Bestell-App mit dynamischem Warenkorb.
+
+| Desktop | Mobile |
+|:---:|:---:|
+| ![Desktop](./bestellapp-desktop.webp) | ![Mobile](./bestellapp-mobile.webp) |
+
+[Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellapp)
 
 ### 🎯 Mein Ziel
 

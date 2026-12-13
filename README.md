@@ -57,9 +57,9 @@ Eine webbasierte Aufgabenverwaltung mit Kanban-Board und Kontaktverwaltung.
 
 **Meine gestalteten Seiten:**
 
-![JOIN Login](./assets/join/login.png)
+![JOIN Login](./assets/join/join-login.png)
 
-![JOIN Signup](./assets/join/signup.png)
+![JOIN Signup](./assets/join/join-sign-up.png)
 
 [🚀 Live-Demo öffnen](https://join-3308.developerakademie.net/join/html/login.html)
 

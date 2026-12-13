@@ -21,7 +21,7 @@ Eine responsive Bestell-App mit dynamischem Warenkorb.
 
 | Desktop | Mobile |
 |:---:|:---:|
-| ![Desktop](./bestellapp-desktop.webp) | ![Mobile](./bestellapp-mobile.webp) |
+| ![Desktop](./assets/bestellapp/desktop.webp) | ![Mobile](./assets/bestellapp/mobile.webp) |
 
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/bestellap/)
 

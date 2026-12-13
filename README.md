@@ -25,7 +25,7 @@ Eine responsive Bestell-App mit dynamischem Warenkorb.
 
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/bestellap/)
 
-[💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellapp)
+[💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellap)
 ### 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.

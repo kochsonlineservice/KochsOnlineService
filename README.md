@@ -1,5 +1,3 @@
-
-![RK Web Design Banner](./rk-profile-banner.png.jpg)
 # 👋 Hallo, ich bin Ralph Koch
 
 ### 💻 Frontend Developer in Training
@@ -15,6 +13,8 @@ Mein Schwerpunkt liegt auf:
 - Responsive Webdesign
 - WordPress
 
+## 🚀 Meine Projekte
+
 ### 🍔 Bestell App – Burger House
 
 Eine responsive Bestell-App mit dynamischem Warenkorb.
@@ -26,6 +26,7 @@ Eine responsive Bestell-App mit dynamischem Warenkorb.
 [🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/bestellap/)
 
 [💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellap)
-### 🎯 Mein Ziel
+
+## 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.

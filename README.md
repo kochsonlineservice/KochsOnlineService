@@ -15,8 +15,7 @@ Mein Schwerpunkt liegt auf:
 - Responsive Webdesign
 - WordPress
 
-### 🚀 Meine Projekte
-### 🍔 Bestell App
+### 🍔 Bestell App – Burger House
 
 Eine responsive Bestell-App mit dynamischem Warenkorb.
 
@@ -24,8 +23,9 @@ Eine responsive Bestell-App mit dynamischem Warenkorb.
 |:---:|:---:|
 | ![Desktop](./bestellapp-desktop.webp) | ![Mobile](./bestellapp-mobile.webp) |
 
-[Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellapp)
+[🚀 Live-Demo öffnen](https://ralphkoch.developerakademie.net/bestellap/)
 
+[💻 Zum GitHub-Projekt](https://github.com/kochsonlineservice/bestellapp)
 ### 🎯 Mein Ziel
 
 Ich möchte moderne, benutzerfreundliche Websites und Webanwendungen entwickeln und mich kontinuierlich weiterentwickeln.
